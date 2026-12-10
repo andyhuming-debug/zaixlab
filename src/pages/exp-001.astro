@@ -1,0 +1,88 @@
+---
+import "../styles/global.css";
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EXP-001: Automated Quantitative Monitoring & Self-Correcting Ledger | ZAIX Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#09090B] text-[#FAFAFA] font-['Inter'] antialiased selection:bg-[#10B981] selection:text-black">
+    <header class="border-b border-zinc-800/80 backdrop-blur-md sticky top-0 z-50 bg-[#09090B]/90">
+      <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-3 hover:opacity-80 transition">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
+          <span class="font-['JetBrains_Mono'] font-bold tracking-wider text-lg">ZAIX<span class="text-[#10B981]">.LAB</span></span>
+        </a>
+        <a href="/" class="text-xs font-['JetBrains_Mono'] text-zinc-400 hover:text-[#10B981] transition">&lt;- BACK_TO_INDEX</a>
+      </div>
+    </header>
+
+    <article class="max-w-3xl mx-auto px-6 pt-16 pb-24">
+      <div class="flex items-center gap-3 font-['JetBrains_Mono'] text-xs text-[#10B981] mb-4">
+        <span>EXP-001</span>
+        <span>·</span>
+        <span>AUTO-PIPELINE</span>
+        <span>·</span>
+        <span>STATUS: DEPLOYED</span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+        Zero-Code to Production: Building a Self-Correcting Quantitative Monitoring Pipeline
+      </h1>
+
+      <p class="text-zinc-400 text-lg leading-relaxed border-b border-zinc-800 pb-8 mb-10">
+        How a non-coder connected GitHub Actions, Google Colab, and a structured error-correction ledger into a zero-maintenance market monitoring system.
+      </p>
+
+      <div class="space-y-8 text-zinc-300 leading-relaxed">
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">01 // The Core Bottleneck</h2>
+          <p>
+            Most solo traders and analysts fall into two traps: either relying on manual chart-watching that leads to emotional drift, or over-engineering expensive cloud servers that require constant DevOps maintenance. The goal of <strong>EXP-001</strong> was simple: build a fully automated, serverless pipeline that ingests market snapshots, evaluates technical signals, logs every decision, and forces a structured post-mortem whenever a signal fails.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">02 // System Architecture</h2>
+          <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-5 font-['JetBrains_Mono'] text-xs text-emerald-400 overflow-x-auto leading-loose">
+            [CRON TRIGGER: GitHub Actions]<br/>
+            &nbsp;&nbsp;└──&gt; Fetches Market &amp; Order-Book Snapshots<br/>
+            &nbsp;&nbsp;└──&gt; Syncs State to [Google Drive Storage]<br/>
+            &nbsp;&nbsp;└──&gt; Executes Backtest &amp; Signal Logic via [Colab Runtime]<br/>
+            &nbsp;&nbsp;└──&gt; Appends Output to [strategy_signals_log.csv]<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└──&gt; Deviation &gt; Threshold? -&gt; Flag for Rule Calibration
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">03 // The Secret Weapon: An Error-Correction Ledger</h2>
+          <p class="mb-4">
+            Generating buy/sell signals is easy; preventing repeated false positives is hard. Instead of blindly trusting automated outputs, every triggered signal is written into a persistent <code>strategy_signals_log</code> ledger with three mandatory fields:
+          </p>
+          <ul class="list-disc pl-6 space-y-2 text-zinc-400">
+            <li><strong class="text-zinc-200">Context Snapshot:</strong> Exact indicator state and volume profile at trigger time.</li>
+            <li><strong class="text-zinc-200">T+N Outcome Delta:</strong> Automated verification of whether price action validated the thesis.</li>
+            <li><strong class="text-zinc-200">Failure Taxonomy:</strong> Categorizing false signals (e.g., low-liquidity fakeout vs. macro gap) to iteratively tighten filter rules.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">04 // Infrastructure Cost &amp; Takeaways</h2>
+          <p>
+            By decoupling scheduling (GitHub Actions), storage (Google Drive), and heavy compute (Colab), the entire pipeline runs at <strong>$0/month fixed server cost</strong>. More importantly, using AI coding assistants to stitch together modular Python scripts proved that domain logic and disciplined feedback loops matter far more than traditional software engineering pedigrees.
+          </p>
+        </section>
+      </div>
+
+      <div class="mt-16 pt-8 border-t border-zinc-800 flex items-center justify-between font-['JetBrains_Mono'] text-xs">
+        <a href="/" class="text-[#10B981] hover:underline">&lt;- RETURN TO LAB INDEX</a>
+        <span class="text-zinc-500">LOGGED BY ZAIX LAB</span>
+      </div>
+    </article>
+  </body>
+</html>

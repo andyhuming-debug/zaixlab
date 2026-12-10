@@ -7,7 +7,7 @@ const experiments = [
     title: "Automated Quantitative Monitoring & Self-Correcting Ledger",
     desc: "Connecting GitHub Actions, Google Colab, and Drive into a zero-maintenance strategy execution & logging pipeline.",
     status: "DEPLOYED",
-    readTime: "8 MIN READ",
+    readTime: "8 MIN READ", href: "/exp-001",
   },
   {
     id: "EXP-002",
@@ -74,7 +74,7 @@ const experiments = [
 
         <div class="grid md:grid-cols-3 gap-6">
           {experiments.map((exp) => (
-            <article class="group bg-zinc-900/50 border border-zinc-800 hover:border-[#10B981]/60 rounded-lg p-6 flex flex-col justify-between transition-all">
+            <a href={exp.href || "#experiments"} class="block group bg-zinc-900/50 border border-zinc-800 hover:border-[#10B981]/60 rounded-lg p-6 flex flex-col justify-between transition-all">
               <div>
                 <div class="flex items-center justify-between font-['JetBrains_Mono'] text-xs mb-4">
                   <span class="text-[#10B981]">{exp.id} · {exp.tag}</span>
@@ -91,7 +91,7 @@ const experiments = [
                 <span>{exp.readTime}</span>
                 <span class="text-zinc-300 group-hover:translate-x-1 transition-transform">READ_LOG -&gt;</span>
               </div>
-            </article>
+            </a>
           ))}
         </div>
       </section>
