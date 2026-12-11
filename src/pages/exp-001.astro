@@ -18,71 +18,142 @@ import "../styles/global.css";
           <span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
           <span class="font-['JetBrains_Mono'] font-bold tracking-wider text-lg">ZAIX<span class="text-[#10B981]">.LAB</span></span>
         </a>
-        <a href="/" class="text-xs font-['JetBrains_Mono'] text-zinc-400 hover:text-[#10B981] transition">&lt;- BACK_TO_INDEX</a>
+        <div class="flex items-center gap-4">
+          <a href="/" class="text-xs font-['JetBrains_Mono'] text-zinc-400 hover:text-[#10B981] transition">
+            <span class="lang-en">&lt;- BACK_TO_INDEX</span>
+            <span class="lang-zh hidden">&lt;- 返回首页</span>
+          </a>
+          <div class="flex items-center bg-zinc-900 border border-zinc-700 rounded p-0.5 font-['JetBrains_Mono'] text-xs">
+            <button id="btn-en" type="button" class="px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black">EN</button>
+            <button id="btn-zh" type="button" class="px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white">中文</button>
+          </div>
+        </div>
       </div>
     </header>
 
     <article class="max-w-3xl mx-auto px-6 pt-16 pb-24">
       <div class="flex items-center gap-3 font-['JetBrains_Mono'] text-xs text-[#10B981] mb-4">
-        <span>EXP-001</span>
+        <span>EXP-001 / SOL-01</span>
         <span>·</span>
-        <span>AUTO-PIPELINE</span>
+        <span class="lang-en">AUTO-PIPELINE</span>
+        <span class="lang-zh hidden">自动化流水线</span>
         <span>·</span>
-        <span>STATUS: DEPLOYED</span>
+        <span class="lang-en">STATUS: DEPLOYED</span>
+        <span class="lang-zh hidden">状态：已上线运行</span>
       </div>
 
       <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight mb-6">
-        Zero-Code to Production: Building a Self-Correcting Quantitative Monitoring Pipeline
+        <span class="lang-en">Zero-Code to Production: Building a Self-Correcting Quantitative Monitoring Pipeline</span>
+        <span class="lang-zh hidden">从零代码到生产环境：搭建具备自我纠错能力的自动化监控流水线</span>
       </h1>
 
       <p class="text-zinc-400 text-lg leading-relaxed border-b border-zinc-800 pb-8 mb-10">
-        How a non-coder connected GitHub Actions, Google Colab, and a structured error-correction ledger into a zero-maintenance market monitoring system.
+        <span class="lang-en">How a non-coder connected GitHub Actions, Google Colab, and a structured error-correction ledger into a low-maintenance market monitoring system.</span>
+        <span class="lang-zh hidden">非程序员如何用 AI 辅助编程，将 GitHub Actions、Google Colab 与结构化“错题本”台账串联成低运维成本的自动化监控闭环。</span>
       </p>
 
       <div class="space-y-8 text-zinc-300 leading-relaxed">
         <section>
-          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">01 // The Core Bottleneck</h2>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">01 // The Core Bottleneck</span>
+            <span class="lang-zh hidden">01 // 核心业务痛点</span>
+          </h2>
           <p>
-            Most solo traders and analysts fall into two traps: either relying on manual chart-watching that leads to emotional drift, or over-engineering expensive cloud servers that require constant DevOps maintenance. The goal of <strong>EXP-001</strong> was simple: build a fully automated, serverless pipeline that ingests market snapshots, evaluates technical signals, logs every decision, and forces a structured post-mortem whenever a signal fails.
+            <span class="lang-en">Many solo operators and analysts fall into two traps: either relying on manual chart-watching that leads to emotional drift, or over-engineering expensive cloud servers that require constant DevOps maintenance. The goal of <strong>EXP-001</strong> was straightforward: build a serverless pipeline that ingests market snapshots, evaluates technical signals, logs every decision, and forces a structured post-mortem whenever a signal fails.</span>
+            <span class="lang-zh hidden">许多独立投资者与业务分析师常常陷入两个困境：要么每天依赖人工盯盘与表格整理，极易因情绪波动产生决策偏差；要么花高价租用云服务器并雇人维护，运维成本极高。<strong>EXP-001</strong> 的目标非常明确：搭建一套完全无服务器化（Serverless）的自动化流水线，定时抓取数据快照、运行策略信号评估、记录每一次触发决策，并在信号失误时强制生成结构化复盘归因。</span>
           </p>
         </section>
 
         <section>
-          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">02 // System Architecture</h2>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">02 // System Architecture</span>
+            <span class="lang-zh hidden">02 // 自动化系统架构</span>
+          </h2>
           <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-5 font-['JetBrains_Mono'] text-xs text-emerald-400 overflow-x-auto leading-loose">
-            [CRON TRIGGER: GitHub Actions]<br/>
-            &nbsp;&nbsp;└──&gt; Fetches Market &amp; Order-Book Snapshots<br/>
-            &nbsp;&nbsp;└──&gt; Syncs State to [Google Drive Storage]<br/>
-            &nbsp;&nbsp;└──&gt; Executes Backtest &amp; Signal Logic via [Colab Runtime]<br/>
-            &nbsp;&nbsp;└──&gt; Appends Output to [strategy_signals_log.csv]<br/>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└──&gt; Deviation &gt; Threshold? -&gt; Flag for Rule Calibration
+            [CRON TRIGGER: GitHub Actions / 定时触发器]<br/>
+            &nbsp;&nbsp;└──&gt; Fetches Market &amp; Order-Book Snapshots (自动抓取行情快照)<br/>
+            &nbsp;&nbsp;└──&gt; Syncs State to [Google Drive Storage] (同步状态至云端存储)<br/>
+            &nbsp;&nbsp;└──&gt; Executes Backtest &amp; Signal Logic via [Colab Runtime] (云端计算引擎跑批)<br/>
+            &nbsp;&nbsp;└──&gt; Appends Output to [strategy_signals_log.csv] (写入结构化信号台账)<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└──&gt; Deviation &gt; Threshold? -&gt; Flag for Rule Calibration (偏差超阈值自动标记复盘)
           </div>
         </section>
 
         <section>
-          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">03 // The Secret Weapon: An Error-Correction Ledger</h2>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">03 // The Secret Weapon: An Error-Correction Ledger</span>
+            <span class="lang-zh hidden">03 // 核心机制：结构化“错题本”自动纠错台账</span>
+          </h2>
           <p class="mb-4">
-            Generating buy/sell signals is easy; preventing repeated false positives is hard. Instead of blindly trusting automated outputs, every triggered signal is written into a persistent <code>strategy_signals_log</code> ledger with three mandatory fields:
+            <span class="lang-en">Generating signals is easy; preventing repeated false positives is hard. Instead of blindly trusting automated outputs, every triggered signal is written into a persistent <code>strategy_signals_log</code> ledger with three mandatory fields:</span>
+            <span class="lang-zh hidden">让系统发出买卖或预警信号并不难，难的是避免系统在同类陷阱里反复犯错。我们没有盲目迷信自动化输出，而是要求每一次信号触发都必须写入持久化台账 <code>strategy_signals_log</code>，并强制记录以下三个核心字段：</span>
           </p>
           <ul class="list-disc pl-6 space-y-2 text-zinc-400">
-            <li><strong class="text-zinc-200">Context Snapshot:</strong> Exact indicator state and volume profile at trigger time.</li>
-            <li><strong class="text-zinc-200">T+N Outcome Delta:</strong> Automated verification of whether price action validated the thesis.</li>
-            <li><strong class="text-zinc-200">Failure Taxonomy:</strong> Categorizing false signals (e.g., low-liquidity fakeout vs. macro gap) to iteratively tighten filter rules.</li>
+            <li>
+              <strong class="text-zinc-200"><span class="lang-en">Context Snapshot:</span><span class="lang-zh hidden">触发时环境快照：</span></strong>
+              <span class="lang-en">Exact indicator state and volume profile at trigger time.</span>
+              <span class="lang-zh hidden">完整锁定触发瞬间的技术指标状态、量能结构与市场背景。</span>
+            </li>
+            <li>
+              <strong class="text-zinc-200"><span class="lang-en">T+N Outcome Delta:</span><span class="lang-zh hidden">T+N 实际结果核验：</span></strong>
+              <span class="lang-en">Automated verification of whether subsequent price action validated the thesis.</span>
+              <span class="lang-zh hidden">在触发后第 N 个交易日由脚本自动回填实际走势偏差，验证原判断是否成立。</span>
+            </li>
+            <li>
+              <strong class="text-zinc-200"><span class="lang-en">Failure Taxonomy:</span><span class="lang-zh hidden">误判归因分类：</span></strong>
+              <span class="lang-en">Categorizing false signals (e.g., low-liquidity fakeout vs. macro gap) to iteratively tighten filter rules.</span>
+              <span class="lang-zh hidden">对失效信号进行标准化归类（如流动性不足假突破、财报前夕跳空等），反推过滤规则持续迭代。</span>
+            </li>
           </ul>
         </section>
 
         <section>
-          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">04 // Infrastructure Cost &amp; Takeaways</h2>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">04 // Infrastructure Cost &amp; Takeaways</span>
+            <span class="lang-zh hidden">04 // 基础设施成本与核心启示</span>
+          </h2>
           <p>
-            By decoupling scheduling (GitHub Actions), storage (Google Drive), and heavy compute (Colab), the entire pipeline runs at <strong>$0/month fixed server cost</strong>. More importantly, using AI coding assistants to stitch together modular Python scripts proved that domain logic and disciplined feedback loops matter far more than traditional software engineering pedigrees.
+            <span class="lang-en">By decoupling scheduling (GitHub Actions), storage (Google Drive), and heavy compute (Colab), the entire pipeline runs with virtually <strong>~$0/month fixed server cost</strong>. More importantly, using AI coding assistants to stitch together modular Python scripts proves that domain logic and disciplined feedback loops matter far more than traditional software engineering pedigrees.</span>
+            <span class="lang-zh hidden">通过将定时调度（GitHub Actions）、数据存储（Google Drive）与计算执行（Colab）彻底解耦，整套自动化流水线的固定服务器开销几乎为 <strong>~$0/月</strong>。更重要的是，这一实战证明了在 AI 时代，对业务逻辑的深刻拆解与严谨的反馈闭环，远比传统编程背景更具商业价值。</span>
           </p>
         </section>
       </div>
 
       <div class="mt-16 pt-8 border-t border-zinc-800 flex items-center justify-between font-['JetBrains_Mono'] text-xs">
-        <a href="/" class="text-[#10B981] hover:underline">&lt;- RETURN TO LAB INDEX</a>
+        <a href="/" class="text-[#10B981] hover:underline">
+          <span class="lang-en">&lt;- RETURN TO LAB INDEX</span>
+          <span class="lang-zh hidden">&lt;- 返回 ZAIX LAB 首页</span>
+        </a>
         <span class="text-zinc-500">LOGGED BY ZAIX LAB</span>
       </div>
     </article>
+
+    <script>
+      function setLanguage(lang: 'en' | 'zh') {
+        localStorage.setItem('zaix_lang', lang);
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.querySelectorAll('.lang-en').forEach((el) => el.classList.toggle('hidden', lang !== 'en'));
+        document.querySelectorAll('.lang-zh').forEach((el) => el.classList.toggle('hidden', lang !== 'zh'));
+
+        const btnEn = document.getElementById('btn-en');
+        const btnZh = document.getElementById('btn-zh');
+        if (btnEn && btnZh) {
+          if (lang === 'en') {
+            btnEn.className = 'px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black';
+            btnZh.className = 'px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+          } else {
+            btnZh.className = 'px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black';
+            btnEn.className = 'px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+          }
+        }
+      }
+
+      const savedLang = localStorage.getItem('zaix_lang') as 'en' | 'zh' | null;
+      const browserLang = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      setLanguage(savedLang || browserLang);
+
+      document.getElementById('btn-en')?.addEventListener('click', () => setLanguage('en'));
+      document.getElementById('btn-zh')?.addEventListener('click', () => setLanguage('zh'));
+    </script>
   </body>
 </html>
