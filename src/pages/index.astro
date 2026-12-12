@@ -10,29 +10,31 @@ const solutions = [
     titleZh: "全自动量化监控与自我纠错复盘流水线",
     painEn: "Reduces manual spreadsheet tracking and emotional decision drift.",
     painZh: "告别人工盯盘与重复表格整理，大幅减少情绪化决策偏差。",
-    roiEn: "Saves ~12 hrs/week · ~$0/mo fixed server overhead",
-    roiZh: "每周节省约 12 小时 · 固定服务器成本近乎 $0/月",
-    statusEn: "VERIFIED BLUEPRINT",
-    statusZh: "实测验证蓝图",
+    proofEn: "Verified Architecture · GitHub Actions + Colab + Error Ledger",
+    proofZh: "实测架构 · 含完整工作流拓扑与自动纠错台账拆解",
+    statusEn: "CASE STUDY",
+    statusZh: "完整拆解",
     href: "/exp-001",
-    actEn: "INSPECT_ARCHITECTURE ->",
-    actZh: "查看架构拆解 ->",
+    role: "business",
+    actEn: "READ_CASE_STUDY ->",
+    actZh: "查看实测详情 ->",
   },
   {
     id: "SOL-02",
     catEn: "CROSS-BORDER COMMERCE",
     catZh: "跨境电商自动化",
     titleEn: "Autonomous Sourcing & Multi-Language Listing Engine",
-    titleZh: "全自动跨境选品比价与多语言上架引擎",
+    titleZh: "全自动跨境选品比价与多语言上架流水线",
     painEn: "Extracts supplier SKUs, benchmarks margins, and generates localized copy.",
     painZh: "自动抓取供应链 SKU、核算利润率并批量生成地道多语言商品文案。",
-    roiEn: "~10x faster SKU launch · Significantly less manual entry",
-    roiZh: "上架效率提升约 10 倍 · 显著减少人工录入成本",
-    statusEn: "IN PRODUCTION",
-    statusZh: "生产环境运行中",
-    href: "#intake",
-    actEn: "REQUEST_DEMO ->",
-    actZh: "申请方案演示 ->",
+    proofEn: "Benchmarked · ~4s/SKU extraction vs ~6 mins manual",
+    proofZh: "实测数据 · 单 SKU 参数提取由 ~6 分钟压缩至 ~4 秒",
+    statusEn: "CASE STUDY",
+    statusZh: "完整拆解",
+    href: "/sol-02",
+    role: "business",
+    actEn: "READ_CASE_STUDY ->",
+    actZh: "查看实测详情 ->",
   },
   {
     id: "SOL-03",
@@ -42,13 +44,14 @@ const solutions = [
     titleZh: "零运维自适应测评与双语报告自动交付系统",
     painEn: "Converts inbound prospects via QR-triggered diagnostics and auto-reports.",
     painZh: "通过扫码触发专业诊断测评，自动生成双语 PDF 报告并邮件直达客户。",
-    roiEn: "Automated lead qualification & instant report delivery",
-    roiZh: "全自动线索筛选与报告交付闭环",
-    statusEn: "VERIFIED BLUEPRINT",
-    statusZh: "实测验证蓝图",
-    href: "#intake",
-    actEn: "DEPLOY_FOR_TEAM ->",
-    actZh: "为团队部署 ->",
+    proofEn: "Live in Production · Deployed on discthinking.com",
+    proofZh: "已商用上线 · 底层架构已在 discthinking.com 稳定运行",
+    statusEn: "LIVE SYSTEM",
+    statusZh: "商用实证",
+    href: "/sol-03",
+    role: "business",
+    actEn: "READ_CASE_STUDY ->",
+    actZh: "查看实测详情 ->",
   },
   {
     id: "SOL-04",
@@ -58,13 +61,14 @@ const solutions = [
     titleZh: "7×24 小时多语言外贸客服与询盘结构化提取助手",
     painEn: "Handles repetitive buyer FAQs and extracts structured order specs from emails.",
     painZh: "自动回复海外买家常见咨询，并从杂乱邮件中精准提取订单规格。",
-    roiEn: "Fast response time · Supports 15+ languages",
-    roiZh: "秒级响应客户询盘 · 支持 15+ 种主流外贸语言",
-    statusEn: "BUILDER READY",
-    statusZh: "开发者已就绪",
+    proofEn: "Open Slot · Seeking vertical AI builder co-launch",
+    proofZh: "开放共建 · 招募具备外贸 Agent 经验的开发者联合上架",
+    statusEn: "CO-BUILD",
+    statusZh: "招募共建",
     href: "#intake",
-    actEn: "MATCH_BUILDER ->",
-    actZh: "匹配开发者 ->",
+    role: "builder",
+    actEn: "APPLY_TO_BUILD ->",
+    actZh: "申请联合上架 ->",
   },
 ];
 
@@ -120,14 +124,14 @@ const bounties = [
   <body class="bg-[#09090B] text-[#FAFAFA] font-['Inter'] antialiased selection:bg-[#10B981] selection:text-black">
     <!-- Top Navigation -->
     <header class="border-b border-zinc-800/80 backdrop-blur-md sticky top-0 z-50 bg-[#09090B]/90">
-      <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="/" class="flex items-center gap-3">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+        <a href="/" class="flex items-center gap-2.5 shrink-0">
           <span class="w-2.5 h-2.5 rounded-full bg-[#10B981] animate-pulse"></span>
-          <span class="font-['JetBrains_Mono'] font-bold tracking-wider text-lg">ZAIX<span class="text-[#10B981]">.LAB</span></span>
+          <span class="font-['JetBrains_Mono'] font-bold tracking-wider text-base sm:text-lg">ZAIX<span class="text-[#10B981]">.LAB</span></span>
         </a>
 
-        <div class="flex items-center gap-4 md:gap-7">
-          <nav class="hidden md:flex items-center gap-7 text-xs font-['JetBrains_Mono'] text-zinc-400">
+        <div class="flex items-center gap-3 md:gap-6">
+          <nav class="hidden lg:flex items-center gap-6 text-xs font-['JetBrains_Mono'] text-zinc-400">
             <a href="#solutions" class="hover:text-[#10B981] transition">
               <span class="lang-en">/SOLUTIONS</span>
               <span class="lang-zh hidden">/精选方案</span>
@@ -136,36 +140,36 @@ const bounties = [
               <span class="lang-en">/BOUNTIES</span>
               <span class="lang-zh hidden">/需求悬赏</span>
             </a>
-            <a href="/exp-001" class="hover:text-[#10B981] transition">
-              <span class="lang-en">/BLUEPRINTS</span>
-              <span class="lang-zh hidden">/架构实战</span>
+            <a href="#about" class="hover:text-[#10B981] transition">
+              <span class="lang-en">/ABOUT_US</span>
+              <span class="lang-zh hidden">/关于与联系</span>
             </a>
             <a href="#intake" class="px-3.5 py-2 bg-[#10B981] text-black font-bold rounded hover:bg-emerald-400 transition">
               <span class="lang-en">POST_OR_SUBMIT</span>
-              <span class="lang-zh hidden">发布需求 / 入驻</span>
+              <span class="lang-zh hidden">发布 / 入驻</span>
             </a>
           </nav>
 
           <!-- Bilingual Switcher -->
-          <div class="flex items-center bg-zinc-900 border border-zinc-700 rounded p-0.5 font-['JetBrains_Mono'] text-xs">
-            <button id="btn-en" type="button" class="px-2.5 py-1 rounded transition cursor-pointer font-bold bg-[#10B981] text-black">EN</button>
-            <button id="btn-zh" type="button" class="px-2.5 py-1 rounded transition cursor-pointer text-zinc-400 hover:text-white">中文</button>
+          <div class="flex items-center bg-zinc-900 border border-zinc-700 rounded p-0.5 font-['JetBrains_Mono'] text-xs shrink-0">
+            <button id="btn-en" type="button" class="px-2 sm:px-2.5 py-1 rounded transition cursor-pointer font-bold bg-[#10B981] text-black">EN</button>
+            <button id="btn-zh" type="button" class="px-2 sm:px-2.5 py-1 rounded transition cursor-pointer text-zinc-400 hover:text-white">中文</button>
           </div>
         </div>
       </div>
     </header>
 
-    <main class="max-w-6xl mx-auto px-6 pt-16 pb-24">
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-24">
       <!-- Hero Banner -->
       <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 px-3 py-1 mb-6 text-xs font-['JetBrains_Mono'] text-[#10B981] bg-[#10B981]/10 border border-[#10B981]/30 rounded">
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 mb-6 text-xs font-['JetBrains_Mono'] text-[#10B981] bg-[#10B981]/10 border border-[#10B981]/30 rounded">
           <span>ECOSYSTEM v2.0</span>
           <span>//</span>
           <span class="lang-en">CURATED AI SOLUTIONS &amp; DEMAND EXCHANGE</span>
-          <span class="lang-zh hidden">AI 商业解决方案精选与需求撮合生态</span>
+          <span class="lang-zh hidden">AI 商业解决方案精选与需求撮合平台</span>
         </div>
 
-        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+        <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
           <span class="lang-en">
             Where AI Innovation <br />
             <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#10B981] to-cyan-400">
@@ -180,12 +184,12 @@ const bounties = [
           </span>
         </h1>
 
-        <p class="text-zinc-400 text-lg md:text-xl leading-relaxed mb-12">
+        <p class="text-zinc-400 text-base sm:text-lg md:text-xl leading-relaxed mb-10 sm:mb-12">
           <span class="lang-en">
-            We bridge the gap between independent AI builders and growing businesses. Discover field-tested AI tools, post real operational bounties, and deploy automation that pays for itself.
+            We bridge the gap between independent AI builders and growing businesses. Discover field-tested AI workflows with real architecture breakdowns, post operational bounties, and connect directly with vetted builders.
           </span>
           <span class="lang-zh hidden">
-            连接 AI 独立开发者与企业经营者。在这里，中小企业主可以直接找到经过实测验证、开箱即用的 AI 降本增效方案，也可以发布定制需求悬赏；开发者可以直接对接真实付费客户。
+            连接 AI 独立开发者与企业经营者。在这里，中小企业主可以直接查看经过真实环境验证、附带架构拆解的 AI 降本增效方案，或发布定制需求悬赏；开发者可以直接对接真实付费客户。
           </span>
         </p>
       </div>
@@ -193,38 +197,38 @@ const bounties = [
       <!-- Dual-Track Routing Cards (Business vs Builder) -->
       <section class="grid md:grid-cols-2 gap-6 mb-24">
         <!-- Track A: For Businesses -->
-        <div class="bg-zinc-900/70 border border-zinc-800 hover:border-[#10B981]/60 rounded-xl p-8 flex flex-col justify-between transition-all">
+        <div class="bg-zinc-900/70 border border-zinc-800 hover:border-[#10B981]/60 rounded-xl p-6 sm:p-8 flex flex-col justify-between transition-all">
           <div>
-            <div class="flex items-center justify-between font-['JetBrains_Mono'] text-xs mb-4">
+            <div class="flex items-center justify-between font-['JetBrains_Mono'] text-xs mb-4 gap-2">
               <span class="text-[#10B981] font-bold">
                 <span class="lang-en">TRACK_01 // FOR BUSINESSES</span>
                 <span class="lang-zh hidden">通道 01 // 我是企业经营者</span>
               </span>
-              <span class="px-2.5 py-0.5 bg-zinc-800 text-zinc-300 rounded">
+              <span class="px-2.5 py-0.5 bg-zinc-800 text-zinc-300 rounded shrink-0">
                 <span class="lang-en">SMBs &amp; OPERATORS</span>
                 <span class="lang-zh hidden">中小企业 / 商家</span>
               </span>
             </div>
-            <h2 class="text-2xl font-bold mb-3">
+            <h2 class="text-xl sm:text-2xl font-bold mb-3">
               <span class="lang-en">Deploy Proven AI Without Hiring an Engineering Team</span>
               <span class="lang-zh hidden">无需组建技术团队，直接部署经过实测的 AI 解决方案</span>
             </h2>
             <p class="text-zinc-400 text-sm leading-relaxed mb-6">
-              <span class="lang-en">Stop guessing which AI tools actually work. Browse battle-tested solutions for customer support, order automation, and marketing—or post a custom workflow bounty with a fixed budget.</span>
-              <span class="lang-zh hidden">告别晦涩的技术黑话与盲目试错。按业务场景挑选已验证 ROI 的智能客服、订单自动化与跨境营销工具，或按预算发布定制化工作流需求。</span>
+              <span class="lang-en">Stop guessing which AI tools actually work. Inspect battle-tested architectures for diagnostics, order automation, and cross-border ops—or post a custom workflow bounty with a clear budget.</span>
+              <span class="lang-zh hidden">告别晦涩的技术黑话与盲目试错。查阅附带真实架构与输出样例的智能诊断、订单自动化与跨境上架工具，或按预算发布定制化工作流需求。</span>
             </p>
             <ul class="space-y-2 text-xs font-['JetBrains_Mono'] text-zinc-300 mb-8">
               <li>
-                <span class="lang-en">[+] Pre-vetted ROI &amp; zero technical jargon</span>
-                <span class="lang-zh hidden">[+] 实验室实测把关，只讲投入产出比</span>
+                <span class="lang-en">[+] Transparent architecture &amp; production benchmarks</span>
+                <span class="lang-zh hidden">[+] 公开真实系统架构与生产环境实测数据</span>
               </li>
               <li>
-                <span class="lang-en">[+] Custom workflow matching within 48 hours</span>
-                <span class="lang-zh hidden">[+] 定制自动化需求 48 小时内精准匹配开发者</span>
+                <span class="lang-en">[+] Direct builder matching within 24–48 hours</span>
+                <span class="lang-zh hidden">[+] 定制自动化需求 24–48 小时内人工精准匹配</span>
               </li>
               <li>
-                <span class="lang-en">[+] Milestone-based delivery &amp; support</span>
-                <span class="lang-zh hidden">[+] 按阶段交付验收，有人负责落地维护</span>
+                <span class="lang-en">[+] Milestone-based delivery &amp; handover support</span>
+                <span class="lang-zh hidden">[+] 按阶段交付验收，协助落地与后续维护</span>
               </li>
             </ul>
           </div>
@@ -233,7 +237,7 @@ const bounties = [
               <span class="lang-en">EXPLORE_SOLUTIONS</span>
               <span class="lang-zh hidden">浏览精选方案</span>
             </a>
-            <a href="#intake" data-role="business" class="role-trigger px-5 py-2.5 bg-zinc-950 border border-zinc-700 text-zinc-200 font-['JetBrains_Mono'] text-xs rounded hover:border-[#10B981] transition">
+            <a href="#intake" data-role="business" data-ref="NEW-BOUNTY" class="role-trigger px-5 py-2.5 bg-zinc-950 border border-zinc-700 text-zinc-200 font-['JetBrains_Mono'] text-xs rounded hover:border-[#10B981] transition">
               <span class="lang-en">POST_A_BOUNTY -&gt;</span>
               <span class="lang-zh hidden">发布商业需求 -&gt;</span>
             </a>
@@ -241,19 +245,19 @@ const bounties = [
         </div>
 
         <!-- Track B: For AI Creators & Builders -->
-        <div class="bg-zinc-900/70 border border-zinc-800 hover:border-cyan-400/60 rounded-xl p-8 flex flex-col justify-between transition-all">
+        <div class="bg-zinc-900/70 border border-zinc-800 hover:border-cyan-400/60 rounded-xl p-6 sm:p-8 flex flex-col justify-between transition-all">
           <div>
-            <div class="flex items-center justify-between font-['JetBrains_Mono'] text-xs mb-4">
+            <div class="flex items-center justify-between font-['JetBrains_Mono'] text-xs mb-4 gap-2">
               <span class="text-cyan-400 font-bold">
                 <span class="lang-en">TRACK_02 // FOR AI BUILDERS</span>
                 <span class="lang-zh hidden">通道 02 // 我是 AI 创造者</span>
               </span>
-              <span class="px-2.5 py-0.5 bg-zinc-800 text-zinc-300 rounded">
+              <span class="px-2.5 py-0.5 bg-zinc-800 text-zinc-300 rounded shrink-0">
                 <span class="lang-en">DEVS &amp; INDIE MAKERS</span>
                 <span class="lang-zh hidden">开发者 / 独立团队</span>
               </span>
             </div>
-            <h2 class="text-2xl font-bold mb-3">
+            <h2 class="text-xl sm:text-2xl font-bold mb-3">
               <span class="lang-en">Turn Your AI Agents &amp; Scripts into Paying Customers</span>
               <span class="lang-zh hidden">把你的 AI 智能体与自动化脚本转化为真实商业订单</span>
             </h2>
@@ -281,7 +285,7 @@ const bounties = [
               <span class="lang-en">VIEW_OPEN_BOUNTIES</span>
               <span class="lang-zh hidden">查看需求悬赏榜</span>
             </a>
-            <a href="#intake" data-role="builder" class="role-trigger px-5 py-2.5 bg-zinc-950 border border-zinc-700 text-zinc-200 font-['JetBrains_Mono'] text-xs rounded hover:border-cyan-400 transition">
+            <a href="#intake" data-role="builder" data-ref="TOOL-SUBMISSION" class="role-trigger px-5 py-2.5 bg-zinc-950 border border-zinc-700 text-zinc-200 font-['JetBrains_Mono'] text-xs rounded hover:border-cyan-400 transition">
               <span class="lang-en">SUBMIT_YOUR_TOOL -&gt;</span>
               <span class="lang-zh hidden">提交产品入驻 -&gt;</span>
             </a>
@@ -290,7 +294,7 @@ const bounties = [
       </section>
 
       <!-- Section 01: Curated AI Solutions Marketplace -->
-      <section id="solutions" class="mb-24">
+      <section id="solutions" class="scroll-mt-24 mb-24">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-zinc-800 pb-4 mb-8 gap-2">
           <div>
             <span class="font-['JetBrains_Mono'] text-xs text-[#10B981]">
@@ -298,16 +302,16 @@ const bounties = [
               <span class="lang-zh hidden">01 // 商业解决方案精选库</span>
             </span>
             <h2 class="text-2xl font-bold mt-1">
-              <span class="lang-en">Field-Tested AI Solutions &amp; Reference Blueprints</span>
-              <span class="lang-zh hidden">经过真实商业环境验证的 AI 方案与架构蓝图</span>
+              <span class="lang-en">Field-Tested AI Solutions &amp; Architecture Blueprints</span>
+              <span class="lang-zh hidden">附带真实架构拆解与商用实证的 AI 方案库</span>
             </h2>
           </div>
-          <span class="font-['JetBrains_Mono'] text-xs text-zinc-500">VETTED BY ZAIX LAB</span>
+          <span class="font-['JetBrains_Mono'] text-xs text-zinc-500">CLICK CARD FOR FULL TEARDOWN</span>
         </div>
 
         <div class="grid md:grid-cols-2 gap-6">
           {solutions.map((item) => (
-            <a href={item.href} class="group bg-zinc-900/40 border border-zinc-800 hover:border-[#10B981]/60 rounded-lg p-6 flex flex-col justify-between transition-all">
+            <a href={item.href} data-role={item.role} data-ref={`${item.id} (${item.titleEn})`} class={`group bg-zinc-900/40 border border-zinc-800 hover:border-[#10B981]/60 rounded-lg p-6 flex flex-col justify-between transition-all ${item.href === '#intake' ? 'role-trigger' : ''}`}>
               <div>
                 <div class="flex items-center justify-between font-['JetBrains_Mono'] text-xs mb-3">
                   <span class="text-[#10B981]">
@@ -328,12 +332,12 @@ const bounties = [
                   <span class="lang-zh hidden">{item.painZh}</span>
                 </p>
               </div>
-              <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between font-['JetBrains_Mono'] text-xs">
+              <div class="pt-4 border-t border-zinc-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2 font-['JetBrains_Mono'] text-xs">
                 <span class="text-emerald-400/90">
-                  <span class="lang-en">{item.roiEn}</span>
-                  <span class="lang-zh hidden">{item.roiZh}</span>
+                  <span class="lang-en">{item.proofEn}</span>
+                  <span class="lang-zh hidden">{item.proofZh}</span>
                 </span>
-                <span class="text-zinc-300 group-hover:translate-x-1 transition-transform">
+                <span class="text-zinc-300 group-hover:translate-x-1 transition-transform shrink-0">
                   <span class="lang-en">{item.actEn}</span>
                   <span class="lang-zh hidden">{item.actZh}</span>
                 </span>
@@ -344,7 +348,7 @@ const bounties = [
       </section>
 
       <!-- Section 02: Business Demand Bounty Board -->
-      <section id="bounties" class="mb-24">
+      <section id="bounties" class="scroll-mt-24 mb-24">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-zinc-800 pb-4 mb-8 gap-2">
           <div>
             <span class="font-['JetBrains_Mono'] text-xs text-cyan-400">
@@ -356,7 +360,7 @@ const bounties = [
               <span class="lang-zh hidden">待认领的企业 AI 定制开发需求</span>
             </h2>
           </div>
-          <a href="#intake" class="font-['JetBrains_Mono'] text-xs text-cyan-400 hover:underline">
+          <a href="#intake" data-role="business" data-ref="NEW-BOUNTY" class="role-trigger font-['JetBrains_Mono'] text-xs text-cyan-400 hover:underline">
             <span class="lang-en">+ POST NEW DEMAND</span>
             <span class="lang-zh hidden">+ 发布新商业需求</span>
           </a>
@@ -385,7 +389,7 @@ const bounties = [
                   <span class="lang-zh hidden">{bnt.descZh}</span>
                 </p>
               </div>
-              <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between font-['JetBrains_Mono'] text-xs">
+              <div class="pt-4 border-t border-zinc-800/80 flex items-center justify-between font-['JetBrains_Mono'] text-xs gap-2">
                 <div>
                   <span class="text-zinc-500 block text-[10px]">
                     <span class="lang-en">EST. BUDGET</span>
@@ -393,7 +397,7 @@ const bounties = [
                   </span>
                   <span class="text-white font-bold">{bnt.budget}</span>
                 </div>
-                <a href="#intake" data-role="builder" data-ref={bnt.id} class="role-trigger px-3 py-1.5 bg-zinc-800 hover:bg-cyan-400 hover:text-black text-zinc-200 rounded transition">
+                <a href="#intake" data-role="builder" data-ref={`${bnt.id} (${bnt.titleZh})`} class="role-trigger px-3 py-1.5 bg-zinc-800 hover:bg-cyan-400 hover:text-black text-zinc-200 rounded transition shrink-0">
                   <span class="lang-en">CLAIM_BOUNTY</span>
                   <span class="lang-zh hidden">认领需求</span>
                 </a>
@@ -403,20 +407,75 @@ const bounties = [
         </div>
       </section>
 
-      <!-- Section 03: Zero-Friction Matchmaking Intake -->
-      <section id="intake" class="bg-zinc-900/80 border border-zinc-800 rounded-xl p-8 md:p-12">
+      <!-- Section 03: About ZAIX Lab & Direct Trust / Contact -->
+      <section id="about" class="scroll-mt-24 mb-24 bg-zinc-900/50 border border-zinc-800 rounded-xl p-6 sm:p-10">
+        <div class="grid md:grid-cols-5 gap-8 items-start">
+          <div class="md:col-span-3 space-y-4">
+            <span class="font-['JetBrains_Mono'] text-xs text-[#10B981]">
+              <span class="lang-en">03 // WHO IS BEHIND ZAIX LAB</span>
+              <span class="lang-zh hidden">03 // 关于 ZAIX LAB 与发起人</span>
+            </span>
+            <h2 class="text-2xl font-bold">
+              <span class="lang-en">Built by Operators Who Understand Both Business &amp; AI</span>
+              <span class="lang-zh hidden">由懂企业运营与跨境业务的实践者发起的 AI 生态连接器</span>
+            </h2>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              <span class="lang-en">
+                ZAIX Lab is an independent AI technology &amp; commercial ecosystem initiative founded by <strong>Ming Hu</strong>. With over a decade of experience in enterprise operations, international trade, and cross-border business development, we focus on solving one core problem: translating complex AI engineering into reliable, ROI-positive tools for everyday business owners—while helping independent AI builders reach paying global customers.
+              </span>
+              <span class="lang-zh hidden">
+                <strong>ZAIX Lab</strong> 由 <strong>Ming Hu</strong> 发起创立，是一个专注于 AI 商业落地与跨境供需撮合的独立科技生态项目。依托十余年企业运营、跨境贸易与商业合作管理经验，我们不卖空泛概念，只做两件事：帮中小企业主筛选真正能省人省钱的 AI 工具，帮优秀的技术开发者打通海内外商业变现渠道。
+              </span>
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2 font-['JetBrains_Mono'] text-xs text-zinc-300">
+              <span class="px-3 py-1 bg-zinc-950 border border-zinc-800 rounded">Shanghai · Global Remote</span>
+              <span class="px-3 py-1 bg-zinc-950 border border-zinc-800 rounded">Independent AI &amp; Tech Track</span>
+            </div>
+          </div>
+
+          <div class="md:col-span-2 bg-[#09090B] border border-zinc-800 rounded-lg p-6 space-y-4 font-['JetBrains_Mono'] text-xs">
+            <div class="text-[#10B981] font-bold">
+              <span class="lang-en">// DIRECT CONTACT CHANNELS</span>
+              <span class="lang-zh hidden">// 官方直连联系方式</span>
+            </div>
+            <div>
+              <span class="text-zinc-500 block mb-1">
+                <span class="lang-en">OFFICIAL EMAIL (24H RESPONSE)</span>
+                <span class="lang-zh hidden">官方合作与对接邮箱（24小时内回复）</span>
+              </span>
+              <div class="flex items-center justify-between bg-zinc-900 border border-zinc-800 rounded px-3 py-2">
+                <a href="mailto:contact@zaixlab.com" class="text-zinc-200 hover:text-[#10B981]">contact@zaixlab.com</a>
+                <button id="copy-email" type="button" class="text-[11px] text-[#10B981] hover:underline cursor-pointer">COPY</button>
+              </div>
+            </div>
+            <div>
+              <span class="text-zinc-500 block mb-1">
+                <span class="lang-en">WECHAT / DIRECT DESK</span>
+                <span class="lang-zh hidden">微信人工对接通道</span>
+              </span>
+              <p class="text-zinc-300 leading-relaxed">
+                <span class="lang-en">Leave your WeChat ID in the intake form below or email us to receive our direct founder WeChat QR code.</span>
+                <span class="lang-zh hidden">在下方表单留下您的微信号，或发送邮件至官方邮箱，我们将第一时间添加您的微信拉群对接。</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 04: Zero-Friction Matchmaking Intake -->
+      <section id="intake" class="scroll-mt-24 bg-zinc-900/80 border border-zinc-800 rounded-xl p-6 sm:p-10 md:p-12">
         <div class="max-w-2xl">
           <span class="font-['JetBrains_Mono'] text-xs text-[#10B981]">
-            <span class="lang-en">03 // ECOSYSTEM_GATEWAY</span>
-            <span class="lang-zh hidden">03 // 供需对接与入驻通道</span>
+            <span class="lang-en">04 // ECOSYSTEM_GATEWAY</span>
+            <span class="lang-zh hidden">04 // 供需对接与入驻通道</span>
           </span>
           <h2 class="text-2xl md:text-3xl font-bold mt-2 mb-3">
             <span class="lang-en">Start a Match or Submit Your AI Product</span>
             <span class="lang-zh hidden">发布企业自动化需求，或申请 AI 产品入驻</span>
           </h2>
           <p class="text-zinc-400 text-sm mb-8">
-            <span class="lang-en">Whether you are a business owner looking to automate repetitive workflows or an AI builder ready to monetize your tools, submit your brief below. Every request is personally reviewed within 24 hours.</span>
-            <span class="lang-zh hidden">无论你是希望用 AI 替代重复人工的企业主，还是希望将 AI 工具推向海内外市场的开发者，请填写下方简报，我们将在 24 小时内人工审核并对接。</span>
+            <span class="lang-en">Every submission is personally reviewed within 24 hours. Prefer direct email? Write to <a href="mailto:contact@zaixlab.com" class="text-[#10B981] underline">contact@zaixlab.com</a> anytime.</span>
+            <span class="lang-zh hidden">每一条提交均由创始人团队在 24 小时内人工审核对接。也可以直接发送邮件至 <a href="mailto:contact@zaixlab.com" class="text-[#10B981] underline">contact@zaixlab.com</a>。</span>
           </p>
 
           <form id="intake-form" class="space-y-4">
@@ -427,8 +486,8 @@ const bounties = [
                   <span class="lang-zh hidden">我的身份...</span>
                 </label>
                 <select id="user-role" class="w-full bg-[#09090B] border border-zinc-700 rounded px-3.5 py-2.5 text-sm font-['JetBrains_Mono'] text-zinc-200 focus:outline-none focus:border-[#10B981]">
-                  <option value="Business Owner / 企业主 (寻求 AI 方案或发布悬赏)">Business Owner / 企业主 (寻求 AI 方案)</option>
-                  <option value="AI Builder / 开发者 (产品入驻或认领悬赏)">AI Builder / 开发者 (产品入驻 / 认领悬赏)</option>
+                  <option value="Business Owner / 企业主">Business Owner / 企业主</option>
+                  <option value="AI Builder / 开发者">AI Builder / 开发者</option>
                 </select>
               </div>
               <div>
@@ -460,7 +519,7 @@ const bounties = [
 
     <footer class="border-t border-zinc-800/80 py-10 text-center font-['JetBrains_Mono'] text-xs text-zinc-500">
       <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <span>© 2026 ZAIX LAB (ZAIXLAB.COM) · WHERE AI INNOVATION MEETS BUSINESS.</span>
+        <span>© 2026 ZAIX LAB (ZAIXLAB.COM) · CONTACT@ZAIXLAB.COM</span>
         <span>LEARN · BUILD · SHARE · CONNECT · GROW</span>
       </div>
     </footer>
@@ -481,11 +540,11 @@ const bounties = [
         const btnZh = document.getElementById('btn-zh');
         if (btnEn && btnZh) {
           if (lang === 'en') {
-            btnEn.className = 'px-2.5 py-1 rounded transition cursor-pointer font-bold bg-[#10B981] text-black';
-            btnZh.className = 'px-2.5 py-1 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+            btnEn.className = 'px-2 sm:px-2.5 py-1 rounded transition cursor-pointer font-bold bg-[#10B981] text-black';
+            btnZh.className = 'px-2 sm:px-2.5 py-1 rounded transition cursor-pointer text-zinc-400 hover:text-white';
           } else {
-            btnZh.className = 'px-2.5 py-1 rounded transition cursor-pointer font-bold bg-[#10B981] text-black';
-            btnEn.className = 'px-2.5 py-1 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+            btnZh.className = 'px-2 sm:px-2.5 py-1 rounded transition cursor-pointer font-bold bg-[#10B981] text-black';
+            btnEn.className = 'px-2 sm:px-2.5 py-1 rounded transition cursor-pointer text-zinc-400 hover:text-white';
           }
         }
       }
@@ -497,22 +556,40 @@ const bounties = [
       document.getElementById('btn-en')?.addEventListener('click', () => setLanguage('en'));
       document.getElementById('btn-zh')?.addEventListener('click', () => setLanguage('zh'));
 
+      function applyIntakeContext(role: string | null, ref: string | null) {
+        const select = document.getElementById('user-role') as HTMLSelectElement;
+        const brief = document.getElementById('user-brief') as HTMLTextAreaElement;
+        if (select && role) {
+          select.selectedIndex = role === 'builder' ? 1 : 0;
+        }
+        if (brief && ref && ref !== 'NEW-BOUNTY' && ref !== 'TOOL-SUBMISSION') {
+          const currentLang = localStorage.getItem('zaix_lang') || 'en';
+          brief.value = currentLang === 'zh'
+            ? `【意向项目：${ref}】\n我的具体需求 / 产品演示链接：`
+            : `[Reference: ${ref}]\nDetails / Demo URL: `;
+        }
+      }
+
+      // Handle URL query params when redirected from subpages (e.g., /?ref=SOL-02#intake)
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlRef = urlParams.get('ref');
+      if (urlRef) {
+        applyIntakeContext('business', urlRef);
+      }
+
       document.querySelectorAll('.role-trigger').forEach((btn) => {
         btn.addEventListener('click', () => {
           const role = btn.getAttribute('data-role');
           const ref = btn.getAttribute('data-ref');
-          const select = document.getElementById('user-role') as HTMLSelectElement;
-          const brief = document.getElementById('user-brief') as HTMLTextAreaElement;
-          if (select) {
-            select.selectedIndex = role === 'builder' ? 1 : 0;
-          }
-          if (brief && ref) {
-            const currentLang = localStorage.getItem('zaix_lang') || 'en';
-            brief.value = currentLang === 'zh'
-              ? `申请认领/对接悬赏项目 ${ref}：`
-              : `Interested in claiming/discussing ${ref}: `;
-          }
+          applyIntakeContext(role, ref);
         });
+      });
+
+      document.getElementById('copy-email')?.addEventListener('click', (e) => {
+        navigator.clipboard?.writeText('contact@zaixlab.com');
+        const btn = e.target as HTMLButtonElement;
+        btn.textContent = 'COPIED!';
+        setTimeout(() => (btn.textContent = 'COPY'), 2000);
       });
 
       const form = document.getElementById('intake-form');
@@ -530,7 +607,7 @@ const bounties = [
         if (feedback) {
           const currentLang = localStorage.getItem('zaix_lang') || 'en';
           feedback.textContent = currentLang === 'zh'
-            ? ">> 正在唤起您的默认邮件客户端发送至 contact@zaixlab.com..."
+            ? ">> 正在唤起您的默认邮件客户端发送至 contact@zaixlab.com（如未自动弹出，请直接复制上方邮箱联系我们）"
             : ">> Dispatching via your default mail client to contact@zaixlab.com...";
           feedback.classList.remove('hidden');
         }

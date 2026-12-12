@@ -1,0 +1,156 @@
+---
+import "../styles/global.css";
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOL-02: Autonomous Cross-Border Sourcing & Multi-Language Listing Engine | ZAIX Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#09090B] text-[#FAFAFA] font-['Inter'] antialiased selection:bg-[#10B981] selection:text-black">
+    <header class="border-b border-zinc-800/80 backdrop-blur-md sticky top-0 z-50 bg-[#09090B]/90">
+      <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-3 hover:opacity-80 transition">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
+          <span class="font-['JetBrains_Mono'] font-bold tracking-wider text-lg">ZAIX<span class="text-[#10B981]">.LAB</span></span>
+        </a>
+        <div class="flex items-center gap-4">
+          <a href="/" class="text-xs font-['JetBrains_Mono'] text-zinc-400 hover:text-[#10B981] transition">
+            <span class="lang-en">&lt;- BACK_TO_INDEX</span>
+            <span class="lang-zh hidden">&lt;- 返回首页</span>
+          </a>
+          <div class="flex items-center bg-zinc-900 border border-zinc-700 rounded p-0.5 font-['JetBrains_Mono'] text-xs">
+            <button id="btn-en" type="button" class="px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black">EN</button>
+            <button id="btn-zh" type="button" class="px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white">中文</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <article class="max-w-3xl mx-auto px-6 pt-16 pb-24">
+      <div class="flex flex-wrap items-center gap-3 font-['JetBrains_Mono'] text-xs text-[#10B981] mb-4">
+        <span>SOL-02 / EXP-002</span>
+        <span>·</span>
+        <span class="lang-en">CROSS-BORDER COMMERCE</span>
+        <span class="lang-zh hidden">跨境电商自动化</span>
+        <span>·</span>
+        <span class="lang-en">STATUS: IN PRODUCTION</span>
+        <span class="lang-zh hidden">状态：生产环境运行中</span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+        <span class="lang-en">Autonomous Sourcing, Margin Verification &amp; Multi-Language Listing Pipeline</span>
+        <span class="lang-zh hidden">全自动跨境选品比价、利润核验与多语言上架流水线</span>
+      </h1>
+
+      <p class="text-zinc-400 text-lg leading-relaxed border-b border-zinc-800 pb-8 mb-10">
+        <span class="lang-en">Eliminating repetitive SKU data entry, supplier price cross-checking, and manual translation for cross-border Shopify and marketplace sellers.</span>
+        <span class="lang-zh hidden">专为跨境独立站与多平台卖家打造，彻底替代人工搬运 1688 供应链参数、核算跨境运费毛利以及多语言商品详情页编写。</span>
+      </p>
+
+      <div class="space-y-8 text-zinc-300 leading-relaxed">
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">01 // Business Problem Solved</span>
+            <span class="lang-zh hidden">01 // 解决的真实业务痛点</span>
+          </h2>
+          <p>
+            <span class="lang-en">A typical cross-border operator spends 15–25 minutes per SKU extracting factory specs, converting currencies, calculating volumetric shipping costs, filtering compliance-restricted keywords, and rewriting localized product descriptions. Scaling to 100+ SKUs manually creates severe operational bottlenecks and human pricing errors.</span>
+            <span class="lang-zh hidden">传统跨境运营团队每上架一个新 SKU，平均需要花费 15–25 分钟提取工厂规格参数、换算汇率与抛重运费、排查海外违禁词并撰写地道的多语言文案。一旦需要批量测试上百个选品，人工操作不仅耗时极长，还极易出现报价算错导致的亏损。</span>
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">02 // Verified Pipeline Architecture</span>
+            <span class="lang-zh hidden">02 // 实测流水线工作流架构</span>
+          </h2>
+          <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-5 font-['JetBrains_Mono'] text-xs text-emerald-400 overflow-x-auto leading-loose">
+            [INPUT: Supplier URL / Raw Spec Sheet] (输入供应链链接或规格表)<br/>
+            &nbsp;&nbsp;└──&gt; Step 1: Headless Scraper extracts weight, dimensions &amp; tier pricing<br/>
+            &nbsp;&nbsp;└──&gt; Step 2: Compliance Shield checks restricted materials &amp; trademark terms<br/>
+            &nbsp;&nbsp;└──&gt; Step 3: Margin Engine computes landed cost + target retail price<br/>
+            &nbsp;&nbsp;└──&gt; Step 4: LLM Copywriter generates SEO titles, bullets &amp; alt-text (EN/DE/JP)<br/>
+            &nbsp;&nbsp;└──&gt; [OUTPUT: Ready-to-Import Shopify CSV / Direct API Draft]
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">03 // Sample Automated Output (Sanitized Production Log)</span>
+            <span class="lang-zh hidden">03 // 生产环境脱敏输出样例</span>
+          </h2>
+          <div class="overflow-x-auto border border-zinc-800 rounded-lg">
+            <table class="w-full text-left text-xs font-['JetBrains_Mono']">
+              <thead class="bg-zinc-900 text-zinc-400 border-b border-zinc-800">
+                <tr>
+                  <th class="p-3">STAGE / 环节</th>
+                  <th class="p-3">MANUAL PROCESS / 传统人工</th>
+                  <th class="p-3 text-[#10B981]">ZAIX PIPELINE / 自动化流水线</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-zinc-800/80 text-zinc-300">
+                <tr>
+                  <td class="p-3">Spec &amp; Weight Extraction</td>
+                  <td class="p-3 text-zinc-500">~6 mins / SKU</td>
+                  <td class="p-3 text-emerald-400">~4 seconds (Automated DOM parse)</td>
+                </tr>
+                <tr>
+                  <td class="p-3">Compliance &amp; IP Risk Check</td>
+                  <td class="p-3 text-zinc-500">Manual keyword guess</td>
+                  <td class="p-3 text-emerald-400">Rule-based + LLM blacklist filter</td>
+                </tr>
+                <tr>
+                  <td class="p-3">Localized Listing Copy</td>
+                  <td class="p-3 text-zinc-500">~12 mins / SKU</td>
+                  <td class="p-3 text-emerald-400">~8 seconds (Structured JSON output)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="mt-14 p-6 bg-zinc-900/80 border border-zinc-800 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="font-bold text-base">
+            <span class="lang-en">Need this workflow adapted for your store?</span>
+            <span class="lang-zh hidden">希望为你的跨境团队部署这套自动化选品上架系统？</span>
+          </h3>
+          <p class="text-xs text-zinc-400 mt-1">
+            <span class="lang-en">Supports Shopify, WooCommerce, and custom ERP CSV schemas.</span>
+            <span class="lang-zh hidden">支持对接 Shopify、独立站及自定义 ERP 表格格式。</span>
+          </p>
+        </div>
+        <a href="/?ref=SOL-02#intake" class="px-5 py-2.5 bg-[#10B981] text-black font-['JetBrains_Mono'] font-bold text-xs rounded hover:bg-emerald-400 transition shrink-0">
+          <span class="lang-en">REQUEST_DEPLOYMENT -&gt;</span>
+          <span class="lang-zh hidden">申请部署此方案 -&gt;</span>
+        </a>
+      </div>
+    </article>
+
+    <script>
+      function setLanguage(lang: 'en' | 'zh') {
+        localStorage.setItem('zaix_lang', lang);
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.querySelectorAll('.lang-en').forEach((el) => el.classList.toggle('hidden', lang !== 'en'));
+        document.querySelectorAll('.lang-zh').forEach((el) => el.classList.toggle('hidden', lang !== 'zh'));
+        const btnEn = document.getElementById('btn-en');
+        const btnZh = document.getElementById('btn-zh');
+        if (btnEn && btnZh) {
+          btnEn.className = lang === 'en' ? 'px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black' : 'px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+          btnZh.className = lang === 'zh' ? 'px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black' : 'px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+        }
+      }
+      const savedLang = localStorage.getItem('zaix_lang') as 'en' | 'zh' | null;
+      const browserLang = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      setLanguage(savedLang || browserLang);
+      document.getElementById('btn-en')?.addEventListener('click', () => setLanguage('en'));
+      document.getElementById('btn-zh')?.addEventListener('click', () => setLanguage('zh'));
+    </script>
+  </body>
+</html>

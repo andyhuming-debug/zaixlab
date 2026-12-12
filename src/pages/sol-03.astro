@@ -1,0 +1,144 @@
+---
+import "../styles/global.css";
+---
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOL-03: Zero-Ops Adaptive Assessment & Instant PDF Delivery Engine | ZAIX Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#09090B] text-[#FAFAFA] font-['Inter'] antialiased selection:bg-[#10B981] selection:text-black">
+    <header class="border-b border-zinc-800/80 backdrop-blur-md sticky top-0 z-50 bg-[#09090B]/90">
+      <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-3 hover:opacity-80 transition">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
+          <span class="font-['JetBrains_Mono'] font-bold tracking-wider text-lg">ZAIX<span class="text-[#10B981]">.LAB</span></span>
+        </a>
+        <div class="flex items-center gap-4">
+          <a href="/" class="text-xs font-['JetBrains_Mono'] text-zinc-400 hover:text-[#10B981] transition">
+            <span class="lang-en">&lt;- BACK_TO_INDEX</span>
+            <span class="lang-zh hidden">&lt;- 返回首页</span>
+          </a>
+          <div class="flex items-center bg-zinc-900 border border-zinc-700 rounded p-0.5 font-['JetBrains_Mono'] text-xs">
+            <button id="btn-en" type="button" class="px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black">EN</button>
+            <button id="btn-zh" type="button" class="px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white">中文</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <article class="max-w-3xl mx-auto px-6 pt-16 pb-24">
+      <div class="flex flex-wrap items-center gap-3 font-['JetBrains_Mono'] text-xs text-[#10B981] mb-4">
+        <span>SOL-03 / EXP-003</span>
+        <span>·</span>
+        <span class="lang-en">B2B LEAD &amp; DIAGNOSTICS</span>
+        <span class="lang-zh hidden">B2B 获客与诊断引擎</span>
+        <span>·</span>
+        <span class="lang-en">STATUS: LIVE IN PRODUCTION</span>
+        <span class="lang-zh hidden">状态：已上线商用运行</span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+        <span class="lang-en">Zero-Ops Adaptive Assessment &amp; Instant Bilingual Report Delivery System</span>
+        <span class="lang-zh hidden">零运维自适应诊断测评与双语报告自动交付系统</span>
+      </h1>
+
+      <p class="text-zinc-400 text-lg leading-relaxed border-b border-zinc-800 pb-8 mb-10">
+        <span class="lang-en">Live Reference Case: Turning offline workshops, webinars, and inbound traffic into qualified B2B leads via QR-triggered diagnostics and automated PDF reports.</span>
+        <span class="lang-zh hidden">真实商用案例拆解：如何用扫码触发的 40 题自适应测评系统，在无专职运维人员的情况下自动完成客户画像分析、双语诊断报告生成与邮件投递。</span>
+      </p>
+
+      <div class="space-y-8 text-zinc-300 leading-relaxed">
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">01 // Why Traditional Lead Forms Fail</span>
+            <span class="lang-zh hidden">01 // 为什么传统“留资表单”转化率极低</span>
+          </h2>
+          <p>
+            <span class="lang-en">B2B buyers and training clients rarely fill out static "Contact Us" forms unless they receive immediate, personalized value in return. By replacing generic forms with a 5-minute interactive diagnostic engine (already deployed in production at <code>discthinking.com</code>), prospects get an instant behavioral/operational profile while the business captures structured lead data automatically.</span>
+            <span class="lang-zh hidden">企业客户与专业服务买家很少愿意填写枯燥的“留下电话联系我”表单，除非他们能立刻获得有价值的个性化诊断反馈。我们将传统表单升级为 5 分钟交互式诊断测评引擎（已在 <code>discthinking.com</code> 正式商用运行），访客扫码完成测评即可拿到专属诊断报告，企业后台同步沉淀高意向客户画像。</span>
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">02 // Serverless Architecture Blueprint</span>
+            <span class="lang-zh hidden">02 // 零运维 Serverless 系统架构</span>
+          </h2>
+          <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-5 font-['JetBrains_Mono'] text-xs text-emerald-400 overflow-x-auto leading-loose">
+            [QR CODE / CAMPAIGN LINK] (线下活动扫码 / 线上引流入口)<br/>
+            &nbsp;&nbsp;└──&gt; Responsive Bilingual Web App (Astro / React on Cloudflare Edge)<br/>
+            &nbsp;&nbsp;└──&gt; Dynamic Scoring &amp; Dimension Matrix Engine (实时多维度计分引擎)<br/>
+            &nbsp;&nbsp;└──&gt; Automated Visual Report Renderer (动态生成雷达图与行动建议)<br/>
+            &nbsp;&nbsp;└──&gt; Transactional Email API (Resend) -&gt; Delivers Report &amp; Notifies Sales
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-xl font-bold text-white font-['JetBrains_Mono'] mb-3">
+            <span class="lang-en">03 // Key Verified Metrics</span>
+            <span class="lang-zh hidden">03 // 已验证的核心工程与业务指标</span>
+          </h2>
+          <ul class="list-disc pl-6 space-y-2 text-zinc-400">
+            <li>
+              <strong class="text-zinc-200"><span class="lang-en">Global Edge Latency:</span><span class="lang-zh hidden">全球边缘节点秒开：</span></strong>
+              <span class="lang-en">Hosted on Cloudflare Pages; handles simultaneous workshop QR scans with zero server warm-up lag.</span>
+              <span class="lang-zh hidden">部署于 Cloudflare 边缘网络，线下百人同时扫码测评无任何卡顿或服务器扩容成本。</span>
+            </li>
+            <li>
+              <strong class="text-zinc-200"><span class="lang-en">Instant Bilingual Toggle:</span><span class="lang-zh hidden">原生中英双语切换：</span></strong>
+              <span class="lang-en">Supports international and domestic enterprise teams out of the box.</span>
+              <span class="lang-zh hidden">同一套系统同时支持海内外企业客户测试并输出对应语言诊断结果。</span>
+            </li>
+            <li>
+              <strong class="text-zinc-200"><span class="lang-en">Customizable Scoring Logic:</span><span class="lang-zh hidden">可快速复用的行业诊断模板：</span></strong>
+              <span class="lang-en">Can be adapted within days for SaaS readiness audits, financial health checks, or training needs assessments.</span>
+              <span class="lang-zh hidden">可在数天内定制迁移为“企业 AI 成熟度自测”、“外贸数字化诊断”或“财税健康体检”等垂直获客工具。</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="mt-14 p-6 bg-zinc-900/80 border border-zinc-800 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="font-bold text-base">
+            <span class="lang-en">Want a custom diagnostic lead-gen engine for your business?</span>
+            <span class="lang-zh hidden">想为你的业务定制一套专属的“扫码诊断获客系统”？</span>
+          </h3>
+          <p class="text-xs text-zinc-400 mt-1">
+            <span class="lang-en">Includes custom domain deployment, scoring matrix setup, and automated email delivery.</span>
+            <span class="lang-zh hidden">包含独立域名部署、行业题库计分逻辑配置与自动邮件报告投递。</span>
+          </p>
+        </div>
+        <a href="/?ref=SOL-03#intake" class="px-5 py-2.5 bg-[#10B981] text-black font-['JetBrains_Mono'] font-bold text-xs rounded hover:bg-emerald-400 transition shrink-0">
+          <span class="lang-en">CUSTOMIZE_FOR_ME -&gt;</span>
+          <span class="lang-zh hidden">定制同款系统 -&gt;</span>
+        </a>
+      </div>
+    </article>
+
+    <script>
+      function setLanguage(lang: 'en' | 'zh') {
+        localStorage.setItem('zaix_lang', lang);
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.querySelectorAll('.lang-en').forEach((el) => el.classList.toggle('hidden', lang !== 'en'));
+        document.querySelectorAll('.lang-zh').forEach((el) => el.classList.toggle('hidden', lang !== 'zh'));
+        const btnEn = document.getElementById('btn-en');
+        const btnZh = document.getElementById('btn-zh');
+        if (btnEn && btnZh) {
+          btnEn.className = lang === 'en' ? 'px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black' : 'px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+          btnZh.className = lang === 'zh' ? 'px-2 py-0.5 rounded transition cursor-pointer font-bold bg-[#10B981] text-black' : 'px-2 py-0.5 rounded transition cursor-pointer text-zinc-400 hover:text-white';
+        }
+      }
+      const savedLang = localStorage.getItem('zaix_lang') as 'en' | 'zh' | null;
+      const browserLang = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+      setLanguage(savedLang || browserLang);
+      document.getElementById('btn-en')?.addEventListener('click', () => setLanguage('en'));
+      document.getElementById('btn-zh')?.addEventListener('click', () => setLanguage('zh'));
+    </script>
+  </body>
+</html>
